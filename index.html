@@ -101,13 +101,70 @@
     .footer .pipo-logo{width:142px}
     @media(max-width:850px){.pipo-categories{grid-template-columns:repeat(2,minmax(0,1fr))}.pipo-story{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.hero-copy{min-height:0}.hero-photo{min-height:335px;height:335px}.site-head{height:82px}.pipo-logo{width:135px}}
     @media(max-width:520px){.site-head{padding-inline:16px;gap:10px}.pipo-logo{width:122px}.bag-link{padding:9px 12px}.pipo-categories{gap:8px}.pipo-categories a{font-size:12px;padding:10px 8px;gap:6px}.pipo-categories a small{font-size:10px}.category-icon{flex-basis:28px;height:28px;font-size:19px}.pipo-categories b{display:none}.hero h1{font-size:48px}.hero-photo{min-height:310px;height:310px}.hero-copy{border-radius:24px}.hero-photo{border-radius:24px}.pipo-mockups img{height:130px}.product-card{border-radius:20px}}
+    
+    /* Retail refinement */
+    :root{--paper:#fffaf1;--white:#fff;--ink:#132c75;--petrol:#132e84;--petrol2:#1942b0;--coral:#f44639;--yellow:#ffc72c;--line:#ede8df;--muted:#536079}
+    body{background:#fffaf1}
+    .announcement{background:#142d82;color:white;font-weight:800;font-size:12px;padding:10px 14px}
+    .site-head{height:100px;background:#fff;padding-inline:5vw;border-bottom:1px solid #efebe3}
+    .pipo-logo{width:194px;max-height:84px;object-fit:contain;mix-blend-mode:normal}
+    .nav-links{gap:clamp(14px,2.5vw,34px);font-size:14px}
+    .bag-link{background:#fff;border:2px solid var(--ink);box-shadow:none;font-size:13px}
+    .bag-link:hover{background:var(--yellow);color:var(--ink)}
+    .hero{grid-template-columns:.96fr 1.04fr;padding-top:28px;gap:0;align-items:stretch}
+    .hero-copy{background:#ffedba;color:var(--ink);border-radius:30px 0 0 30px;min-height:510px;overflow:hidden;isolation:isolate}
+    .hero-copy:after{width:250px;height:250px;right:-100px;top:-110px;border:35px solid #ffd76b;box-shadow:0 0 0 24px #fff4d2;z-index:-1}
+    .hero .kicker{color:#8b340c;font-size:11px;font-weight:900;letter-spacing:.08em}
+    .hero .kicker-mark{background:var(--coral)}
+    .hero h1{font-size:clamp(46px,5.6vw,80px);line-height:1.02;font-weight:700;letter-spacing:-.035em;margin:20px 0 15px}
+    .hero h1 em{color:#e13a2d}
+    .hero-copy p{color:#4a5272;font-size:17px;line-height:1.55}
+    .hero-cta{gap:16px;margin-top:25px}
+    .hero-cta .button-primary{background:#14349b;color:#fff;box-shadow:0 4px 0 #0c246f;padding:15px 22px}
+    .hero-cta .button-primary:hover{background:#214ac0;color:white}
+    .hero-text-link{color:#14349b;text-decoration-color:#e13a2d}
+    .hero-aside{color:#4a5272;border-color:#d9c58c;margin-top:25px}
+    .hero-aside strong{color:#152f84;font-size:33px;font-weight:600}
+    .hero-photo{border-radius:0 30px 30px 0;min-height:510px}
+    .hero-photo img{object-fit:cover;object-position:center center}
+    .photo-caption{background:#fff;color:var(--ink);border-radius:14px;transform:none;box-shadow:0 4px 18px #122c8120}
+    .pipo-categories{gap:14px;margin-top:14px}
+    .pipo-categories a{border:1px solid #ebdfc8;border-radius:20px;box-shadow:0 4px 14px #382a1610;padding:14px}
+    .category-icon{flex-basis:42px;height:42px;font-size:24px}
+    .section-heading{font-size:clamp(34px,4.1vw,55px);font-weight:600}
+    .collection-note{border-left-color:var(--yellow)}
+    .catalog-grid{gap:26px 20px}
+    .product-card{box-shadow:0 6px 20px #16285d0b;border:1px solid #ece7dd;border-radius:22px}
+    .product-card:hover{border-color:#f6cb68;box-shadow:0 9px 28px #16285d16}
+    .product-photo{background:#f9f7f3;aspect-ratio:1.14}
+    .product-photo img{background:white;padding:22px 10px 20px}
+    .product-collection{background:#ffedba;color:#153078}
+    .product-image-actions span{border-radius:999px;letter-spacing:0;color:#526079}
+    .product-image-actions b{background:#15349e;width:34px;height:34px}
+    .product-title{font-size:24px;line-height:1.08}
+    .product-price{font-size:18px;color:#142e82}
+    .product-copy{padding:19px 18px}
+    .product-actions button{font-size:13px;padding:11px 17px}
+    .product-actions .quick-add{background:#ffca28;color:#102c75;font-weight:900}
+    .filter{border-radius:999px}
+    .filter.active{background:#14349b;color:white}
+    .pipo-story{background:#e8f4ff;border-radius:28px;margin:20px auto;max-width:min(calc(100% - 10vw),1310px);padding:36px}
+    .buyer-info{background:#fff2cd;border-radius:28px;max-width:min(calc(100% - 10vw),1310px)}
+    .season-tile{border-radius:18px;background:#fff}
+    .season-tile img{object-fit:contain}
+    .season-tile span{border-radius:10px}
+    .footer .brand{padding:9px 14px;background:white;border-radius:16px}
+    .footer .pipo-logo{width:162px}
+    .dialog-photo>img{object-fit:contain}
+    @media(max-width:850px){.site-head{height:82px}.pipo-logo{width:150px}.hero{grid-template-columns:1fr;gap:0}.hero-copy{min-height:0;border-radius:24px 24px 0 0}.hero-photo{border-radius:0 0 24px 24px;min-height:390px;height:390px}.hero-copy:after{opacity:.7}.pipo-categories a{padding:12px}.pipo-story{padding:24px}}
+    @media(max-width:520px){.site-head{padding-inline:15px;height:76px}.pipo-logo{width:137px;max-height:65px}.hero{padding:14px 14px 24px}.hero-copy{padding:26px 24px}.hero h1{font-size:46px}.hero-copy p{font-size:15px}.hero-photo{min-height:330px;height:330px}.hero-aside strong{font-size:29px}.pipo-categories{padding-inline:14px;gap:8px}.pipo-categories a{font-size:12px;padding:10px 8px}.category-icon{flex-basis:29px;height:29px;font-size:20px}.pipo-story,.buyer-info{max-width:calc(100% - 28px)}.product-copy{padding:16px}.product-title{font-size:24px}}
     </style>
 </head>
 <body>
   <div class="announcement">Conheça a coleção de estreia do Mundo Pipo • 14 estampas</div>
   <header class="site-head">
     <a class="brand" href="#topo" aria-label="Mundo Pipo, início">
-      <img class="pipo-logo" src="assets/brand/mundo-pipo.webp" alt="Mundo Pipo, mascote azul com estrela amarela" width="930" height="462">
+      <img class="pipo-logo" src="assets/brand/mundo-pipo-transparente.webp" alt="Mundo Pipo, mascote azul com estrela amarela" width="900" height="450">
     </a>
     <nav class="nav-links" aria-label="Navegação principal"><a href="#colecao">Barracas</a><a href="#pipo">O Mundo Pipo</a><a href="#como-funciona">Como funciona</a><a href="#ficha">Sobre o produto</a></nav>
     <div class="head-actions"><button class="admin-link" id="adminOpen">Admin</button><button class="bag-link" id="bagOpen" aria-label="Abrir sacola"><span id="bagCount">0</span><span>Minha sacola</span></button></div>
@@ -115,23 +172,23 @@
   <main id="topo">
     <section class="hero" aria-labelledby="heroTitle">
       <div class="hero-copy">
-        <span class="kicker"><i class="kicker-mark"></i> O primeiro capítulo do Mundo Pipo</span>
-        <h1 id="heroTitle">Um mundo inteiro <em>para imaginar.</em></h1>
-        <p>Escolha entre 14 barracas coloridas e transforme qualquer cantinho em uma aventura. Conheça nossa primeira coleção de produtos infantis.</p>
+        <span class="kicker"><i class="kicker-mark"></i> Coleção de estreia · Barracas infantis</span>
+        <h1 id="heroTitle">Um mundo inteiro<br><em>para imaginar.</em></h1>
+        <p>14 estampas para criar um cantinho especial, cheio de cor, diversão e novas aventuras.</p>
         <div class="hero-cta"><a class="button-primary" href="#colecao">Explorar as barracas</a><a class="hero-text-link" href="#como-funciona">Conhecer o produto</a></div>
-        <div class="hero-aside"><strong>R$ 112,90</strong><span>preço previsto por modelo<br>para a coleção de estreia</span></div>
+        <div class="hero-aside"><strong>R$ 112,90</strong><span>por barraca<br>preço previsto de lançamento</span></div>
       </div>
       <div class="hero-photo"><img src="assets/colecao/princesa-3.webp" alt="Crianças brincando com a barraca Princesa do Reino das Flores"><div class="photo-caption">Brincar é criar mundos<strong>Princesa do Reino das Flores</strong></div></div>
     </section>
     <div class="pipo-categories" aria-label="Encontre sua coleção">
       <a href="#colecao" data-group-link="todos"><span class="category-icon">✦</span><span>Todos os modelos<small>14 mundos para explorar</small></span><b>↗</b></a>
-      <a href="#colecao" data-group-link="imaginar"><span class="category-icon">☄</span><span>Faz de conta<small>Princesas, bichos e aventuras</small></span><b>↗</b></a>
+      <a href="#colecao" data-group-link="imaginar"><span class="category-icon">☄</span><span>Aventuras<small>Princesas, bichos e aventuras</small></span><b>↗</b></a>
       <a href="#colecao" data-group-link="fe"><span class="category-icon">♡</span><span>Fé e cuidado<small>Histórias e valores</small></span><b>↗</b></a>
       <a href="#colecao" data-group-link="natal"><span class="category-icon">★</span><span>Natal<small>Uma festa de imaginação</small></span><b>↗</b></a>
     </div>
     <section class="section season-section" id="colecao">
-      <div class="collection-intro"><div><span class="section-kicker">O catálogo de estreia</span><h2 class="section-heading">Qual é o mundo da vez?</h2><p class="section-lead">O formato é o mesmo: barraca pop-up arredondada, revestida em poliéster e sem armação aparente por fora. O que muda é o universo visual de cada modelo.</p></div><p class="collection-note">Quatorze estampas para a mesma barraca infantil pop-up. R$ 112,90 é o preço previsto. O protótipo vai confirmar medidas, tecido final e montagem; as fotos são estudos visuais da peça.</p></div>
-      <div class="filters" role="group" aria-label="Filtrar as barracas"><button class="filter active" data-filter="todos" aria-pressed="true">Todas</button><button class="filter" data-filter="natal" aria-pressed="false">Clima de fim de ano</button><button class="filter" data-filter="fe" aria-pressed="false">Fé e cuidado</button><button class="filter" data-filter="imaginar" aria-pressed="false">Mundos inventados</button></div>
+      <div class="collection-intro"><div><span class="section-kicker">O catálogo de estreia</span><h2 class="section-heading">Encontre a barraca favorita</h2><p class="section-lead">Escolha a estampa que mais combina com a criança e conheça cada detalhe da coleção.</p></div><p class="collection-note">Quatorze estampas para a mesma barraca infantil pop-up. R$ 112,90 é o preço previsto. O protótipo vai confirmar medidas, tecido final e montagem; as fotos são estudos visuais da peça.</p></div>
+      <div class="filters" role="group" aria-label="Filtrar as barracas"><button class="filter active" data-filter="todos" aria-pressed="true">Todas</button><button class="filter" data-filter="natal" aria-pressed="false">Natal</button><button class="filter" data-filter="fe" aria-pressed="false">Fé e cuidado</button><button class="filter" data-filter="imaginar" aria-pressed="false">Aventuras</button></div>
       <div class="catalog-tools">
         <label for="catalogSearch">Buscar uma estampa</label>
         <input id="catalogSearch" type="search" placeholder="Ex.: princesa ou dinossauro">
@@ -147,14 +204,14 @@
       <details><summary>As imagens mostram o produto final?</summary><p>São imagens conceituais. Cada galeria mostra a estampa, o acabamento proposto e uma cena de brincadeira para você visualizar o modelo.</p></details>
     </section>
     <section class="section pipo-story" id="pipo">
-      <div><span class="section-kicker">Conheça a nossa marca</span><h2 class="section-heading">Oi, eu sou o Pipo!</h2><p>Um pequeno viajante de grandes imaginações. A ideia do Mundo Pipo é levar cor, histórias e diversão para o dia a dia das crianças. As barracas são o começo de um universo que também vai ganhar roupas, toalhas e acessórios.</p><a class="button-primary" href="#colecao">Explorar a primeira coleção</a></div>
+      <div><span class="section-kicker">Conheça a nossa marca</span><h2 class="section-heading">Muito prazer, somos o Mundo Pipo!</h2><p>Um pequeno viajante de grandes imaginações. A ideia do Mundo Pipo é levar cor, histórias e diversão para o dia a dia das crianças. As barracas são o começo de um universo que também vai ganhar roupas, toalhas e acessórios.</p><a class="button-primary" href="#colecao">Explorar a primeira coleção</a></div>
       <div class="pipo-mockups"><img src="assets/brand/embalagem-pipo.webp" alt="Conceito de embalagem Mundo Pipo" loading="lazy"><img src="assets/brand/etiqueta-pipo.webp" alt="Conceito da etiqueta Mundo Pipo em roupa infantil" loading="lazy"><small>Conceitos de identidade e futuras embalagens</small></div>
     </section>
     <section class="intro" id="inspiracao"><div class="intro-inner"><h2>Uma barraca pequena.<br>Um mundo sem tamanho.</h2><p>A coleção nasceu para criar um cantinho da criança dentro de casa — um lugar de leitura, imaginação e aconchego. A linha de fim de ano usa luz, estrelas e partilha como inspiração; os outros temas continuam a brincadeira em qualquer mês.</p></div></section>
     <section class="chapter" aria-labelledby="chapterTitle"><div class="chapter-inner"><div><span class="section-kicker">Uma coleção que acolhe diferenças</span><h2 id="chapterTitle">Cada família vive as datas do seu jeito.</h2><p>A gente não quis transformar uma barraca em símbolo religioso, nem dizer que todas as tradições celebram igual. A proposta é outra: reunir as crianças em torno de coisas que cabem na vida de muita gente — carinho, generosidade, esperança, cuidado e o prazer de estar junto.</p><div class="value-list"><div>Afeto</div><div>Partilha</div><div>Esperança</div><div>Descoberta</div></div></div><figure class="chapter-image"><img src="assets/colecao/criacao-3.webp" alt="Crianças brincam dentro de uma barraca de tecido"><figcaption>Sem rituais. Com espaço para imaginar.</figcaption></figure></div></section>
     <section class="section specs-section" id="ficha"><div class="specs-inner"><div><span class="section-kicker">Transparência de produto</span><h2>O desenho está pronto.<br>A fabricação vem agora.</h2><span class="note-tag">Conceito visual para validar</span><p>O site apresenta a direção da coleção. Ainda não recebemos medidas e dados finais de fabricação; por isso preferimos deixar os campos em aberto até montar o primeiro protótipo, em vez de inventar especificações.</p></div><div class="spec-list"><div class="spec-row"><strong>Produto proposto</strong><span>Barraca infantil pop-up arredondada, com tecido externo de poliéster e armação flexível revestida pelos canais de tecido. Entrada frontal ampla e janela lateral em tela. Sem canos externos aparentes.</span></div><div class="spec-row"><strong>Preço previsto</strong><span>R$ 112,90 por modelo.</span></div><div class="spec-row"><strong>Medidas montada</strong><span>A confirmar com o primeiro protótipo.</span></div><div class="spec-row"><strong>Tecido externo</strong><span>Poliéster estampado, a confirmar com o fornecedor.</span></div><div class="spec-row"><strong>Estrutura, montagem e embalagem</strong><span>Confirmar material da armação flexível, abertura pop-up, montagem e conteúdo da embalagem.</span></div><div class="spec-row"><strong>Imagens</strong><span>Estudos visuais gerados para a coleção; não são fotos de lote fabricado.</span></div></div></div></section>
   </main>
-  <footer class="footer"><div class="footer-inner"><div><a class="brand" href="#topo"><img class="pipo-logo" src="assets/brand/mundo-pipo.webp" alt="Mundo Pipo, mascote azul com estrela amarela" width="930" height="462"></a><p>Um projeto de barracas infantis para transformar um cantinho da casa em lugar de imaginação, leitura e encontro.</p></div><small>Preço previsto. Imagens ilustrativas. Medidas, materiais e detalhes da estrutura serão confirmados depois do protótipo.</small></div></footer>
+  <footer class="footer"><div class="footer-inner"><div><a class="brand" href="#topo"><img class="pipo-logo" src="assets/brand/mundo-pipo-transparente.webp" alt="Mundo Pipo, mascote azul com estrela amarela" width="900" height="450"></a><p>Um projeto de barracas infantis para transformar um cantinho da casa em lugar de imaginação, leitura e encontro.</p></div><small>Preço previsto. Imagens ilustrativas. Medidas, materiais e detalhes da estrutura serão confirmados depois do protótipo.</small></div></footer>
   <div class="overlay" id="productOverlay" role="dialog" aria-modal="true" aria-label="Detalhes da barraca"><article class="dialog product-dialog"><button class="dialog-close" data-close="productOverlay" aria-label="Fechar detalhes">×</button><div class="dialog-photo"><img id="dialogImage" src="" alt=""><div class="thumbnails" id="thumbs"></div><p id="photoLabel" aria-live="polite"></p></div><div class="dialog-copy"><span class="section-kicker" id="dialogTag"></span><h2 id="dialogTitle"></h2><p id="dialogDescription"></p><div class="detail-price">R$ 112,90 <span class="concept-label">preço previsto</span></div><div class="detail-specs" id="detailSpecs"></div><div class="dialog-actions"><button class="button-primary" id="addToBag">Colocar na sacola</button><span class="concept-label">modelo em fase de conceito</span></div></div></article></div>
   <aside class="cart-drawer" id="cartDrawer" aria-label="Sacola"><div class="drawer-head"><h2>Sacola de histórias</h2><button class="plain-close" id="bagClose" aria-label="Fechar sacola">×</button></div><div class="cart-lines" id="cartLines"></div><div class="cart-total"><div><span>Subtotal previsto</span><span id="cartSubtotal">R$ 0,00</span></div><p>Esta é uma prévia de coleção. O site ainda não registra pedidos nem cobra pagamentos.</p><button class="button-primary" id="openPayment">Ver Pix configurado</button></div></aside>
   <div class="overlay" id="adminOverlay" role="dialog" aria-modal="true" aria-label="Configurar Pix"><section class="dialog admin-dialog"><button class="dialog-close" data-close="adminOverlay" aria-label="Fechar painel">×</button><span class="section-kicker">Configuração local</span><h2>Dados do Pix</h2><p>Cadastre o recebedor, a chave e uma instrução curta para aparecer na prévia de pagamento.</p><div class="admin-grid"><div class="field full"><label for="storeName">Nome do recebedor</label><input id="storeName" placeholder="Mundo Pipo"></div><div class="field"><label for="pixType">Tipo de chave</label><select id="pixType"><option>CPF/CNPJ</option><option>E-mail</option><option>Telefone</option><option>Aleatória</option></select></div><div class="field"><label for="pixKeyInput">Chave Pix</label><input id="pixKeyInput" placeholder="Digite sua chave"></div><div class="field full"><label for="paymentInstructions">Instrução de pagamento</label><textarea id="paymentInstructions" placeholder="Ex.: confira o nome antes de confirmar o Pix"></textarea></div></div><div class="admin-warning">Por enquanto, estes dados ficam somente neste navegador. O painel ainda não tem login nem banco de dados compartilhado com a loja.</div><div class="admin-actions"><button class="button-primary" id="saveSettings">Salvar neste navegador</button><button class="filter" id="clearSettings">Limpar</button><span class="admin-status" id="adminStatus" aria-live="polite"></span></div></section></div>
@@ -165,7 +222,7 @@
   {
     "name": "Princesa do Reino das Flores",
     "group": "imaginar",
-    "tag": "Faz de conta",
+    "tag": "Aventuras",
     "sub": "Castelo rosa, borboletas e uma princesa aventureira.",
     "desc": "Castelo rosa, borboletas e uma princesa aventureira.",
     "image": "assets/colecao/princesa-1.webp",
@@ -178,7 +235,7 @@
   {
     "name": "Unicórnio Arco-Íris",
     "group": "imaginar",
-    "tag": "Faz de conta",
+    "tag": "Aventuras",
     "sub": "Um unicórnio lilás entre estrelas, nuvens e arco-íris.",
     "desc": "Um unicórnio lilás entre estrelas, nuvens e arco-íris.",
     "image": "assets/colecao/unicornio-1.webp",
@@ -269,7 +326,7 @@
   {
     "name": "Mundo dos Dinossauros",
     "group": "imaginar",
-    "tag": "Faz de conta",
+    "tag": "Aventuras",
     "sub": "Dinossauros coloridos entre palmeiras e montanhas.",
     "desc": "Dinossauros coloridos entre palmeiras e montanhas.",
     "image": "assets/colecao/dinos-1.webp",
@@ -282,7 +339,7 @@
   {
     "name": "Fundo do Mar",
     "group": "imaginar",
-    "tag": "Faz de conta",
+    "tag": "Aventuras",
     "sub": "Golfinhos, tartarugas e peixes num oceano turquesa.",
     "desc": "Golfinhos, tartarugas e peixes num oceano turquesa.",
     "image": "assets/colecao/oceano-1.webp",
@@ -295,7 +352,7 @@
   {
     "name": "Clube da Capivara",
     "group": "imaginar",
-    "tag": "Faz de conta",
+    "tag": "Aventuras",
     "sub": "Capivaras, vitórias-régias e um rio turquesa para inventar aventuras à beira d’água.",
     "desc": "Capivaras, vitórias-régias e um rio turquesa para inventar aventuras à beira d’água.",
     "image": "assets/colecao/capivara-1.webp",
@@ -309,7 +366,7 @@
   {
     "name": "Missão Cachorro Astronauta",
     "group": "imaginar",
-    "tag": "Faz de conta",
+    "tag": "Aventuras",
     "sub": "Um cachorrinho de capacete, planetas coloridos e um céu azul para brincar de viajar pelo espaço.",
     "desc": "Um cachorrinho de capacete, planetas coloridos e um céu azul para brincar de viajar pelo espaço.",
     "image": "assets/colecao/astronauta-1.webp",
@@ -323,7 +380,7 @@
   {
     "name": "Padaria das Fadas",
     "group": "imaginar",
-    "tag": "Faz de conta",
+    "tag": "Aventuras",
     "sub": "Cupcakes, um forno encantado e uma fada confeiteira para brincar de abrir a própria padaria.",
     "desc": "Cupcakes, um forno encantado e uma fada confeiteira para brincar de abrir a própria padaria.",
     "image": "assets/colecao/padaria-1.webp",
